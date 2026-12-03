@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>أحمد | Ahmad</title>
+  <meta name="description" content="الموقع الشخصي لأحمد — نبذة، يوميات، ذكريات، هوايات، أعمال ومقاطع فيديو ومتجري.">
+  <meta name="theme-color" content="#06070b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="أحمد">
+  <meta property="og:description" content="يومياتي، ذكرياتي، هواياتي وأعمالي في مكان واحد.">
+  <meta property="og:image" content="/img/og.jpg">
+  <meta property="og:locale" content="ar_LY">
+  <link rel="icon" type="image/jpeg" href="/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Cormorant+Garamond:ital,wght@1,600&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/profile.css">
+  <link rel="modulepreload" href="/assets/js/util.js">
+  <link rel="modulepreload" href="/assets/js/ui.js">
+  <link rel="modulepreload" href="/assets/js/ahmad.js">
+  <link rel="preload" as="fetch" href="/api/data" crossorigin="anonymous">
+</head>
+<body class="min-h-screen">
+  <div class="atmos" aria-hidden="true"><div class="orb gold"></div><div class="orb blue"></div><div class="pattern"></div></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===================================================== TOP BAR -->
+  <header id="topbar" class="fixed top-0 inset-x-0 z-50">
+    <div class="mx-auto max-w-7xl px-3 sm:px-6">
+      <div class="mt-3 flex items-center justify-between gap-3 rounded-2xl glass px-2.5 py-2 sm:px-3">
+        <div class="flex items-center gap-3">
+          <!-- Triple-click this mark to open the hidden dashboard -->
+          <div id="brand" class="brand-mark" role="img" aria-label="شعار أحمد">
+            <img id="brand-inner" class="brand-photo" src="/img/logo.jpg" alt="" width="128" height="128">
+          </div>
+          <a href="#home" class="brand-text flex flex-col leading-tight">
+            <span id="brand-name" class="font-display font-extrabold text-[15px] text-cream">أحمد</span>
+            <span id="brand-name-en" class="brand-en" dir="ltr">Ahmad</span>
+          </a>
+        </div>
+        <nav id="nav" class="hidden lg:flex items-center text-[15px]" aria-label="التنقل الرئيسي"></nav>
+        <div class="flex items-center gap-2">
+          <button id="menu-btn" type="button" class="lg:hidden btn-ghost !p-2.5" aria-label="القائمة" aria-expanded="false">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" class="lg:hidden hidden mt-2 rounded-2xl glass-strong p-3 grid grid-cols-2 gap-1.5" aria-label="التنقل"></nav>
+    </div>
+  </header>
+
+  <!-- Floating social buttons (filled from the dashboard data) -->
+  <nav id="floating-social" class="floating-social" aria-label="تواصل اجتماعي" hidden></nav>
+
+  <main id="main" class="relative z-10">
+    <!-- ===================================================== HERO -->
+    <section id="home" class="relative min-h-[100svh] flex items-center pt-28 pb-14 overflow-hidden">
+      <div id="hero-bg" class="absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ink-950 to-transparent pointer-events-none"></div>
+
+      <div class="relative w-full mx-auto max-w-6xl px-4 flex flex-col items-center text-center">
+        <h1 id="hero-name" class="sr-only">أحمد</h1>
+        <div id="tilt-stage" class="rise">
+          <div class="float-y tilt-stage">
+            <div id="tilt-card" class="tilt-card relative">
+              <!-- Falcon emblem (ring + flying falcon) is injected here -->
+              <div id="emblem-slot" class="tilt-layer absolute inset-0"></div>
+              <div class="tilt-layer absolute -top-3 -right-4 sm:-right-8 glass rounded-full px-3 py-1.5 text-[11px] sm:text-xs font-bold text-gold-200 flex items-center gap-1.5" style="transform: translateZ(110px)">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_10px_#34d399]"></span>
+                <span id="hero-badge">مرحباً بك</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p id="hero-role" class="mt-3 text-sm sm:text-base text-azure-300/80 font-medium tracking-wide rise" style="animation-delay:.25s"></p>
+        <p class="mt-5 min-h-[2.2em] text-lg sm:text-2xl font-display font-bold text-cream/90 rise" style="animation-delay:.35s"><span id="hero-typing" class="caret"></span></p>
+        <p id="hero-welcome" class="mt-3 max-w-xl text-cream/60 leading-8 text-[15px] sm:text-base rise" style="animation-delay:.45s"></p>
+
+        <a href="#about" class="mt-12 flex flex-col items-center gap-2 text-xs text-cream/40 hover:text-gold-300 transition rise" style="animation-delay:.7s">
+          <span id="scroll-hint">اكتشف المزيد</span>
+          <span class="w-6 h-10 rounded-full border border-current grid justify-center pt-2"><span class="w-1 h-2 rounded-full bg-current animate-bounce"></span></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer relative z-10 border-t border-white/5 mt-6">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 py-12 flex flex-col gap-10">
+      <!-- Store: floating colourful shop + the pointing 3D kid -->
+      <section id="store-zone" class="store-zone" aria-label="المتجر"></section>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 border-t border-white/5 pt-8">
+        <div class="text-center md:text-start">
+          <p id="footer-name" class="font-display font-extrabold text-lg text-gold-200">أحمد</p>
+          <p class="text-sm text-cream/45 mt-1"><span id="copyright-text">جميع الحقوق محفوظة</span> © <span id="year"></span></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>
